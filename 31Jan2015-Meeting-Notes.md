@@ -30,3 +30,14 @@
 
 # Jacob
   * Pointers/dynamic memory -> Classes
+
+# Mary Beth
+  * Website
+  * Talk to alumni
+
+# Jay
+  * Fancy-schmancy gyro
+    * Needs RS-232 connection
+    * No drifting beyond 1/4 degree
+  * Lights be preeeetty
+  * I like turtles
