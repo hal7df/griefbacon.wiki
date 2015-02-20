@@ -8,6 +8,7 @@
     * Left (Victor): 4
     * Right (Victor): 5
     * Bin Extension (Spike): Relay 0
+    * Right Bin Extension (Spike): Relay 1
   * Arm (CAN)
     * Shoulder Left: 11
     * Shoulder Right: 16
